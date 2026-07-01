@@ -1,0 +1,17 @@
+{
+  "outputFields": ["candidateId", "fullName", "skills", "location", "overallConfidence"],
+  "fieldRename": {
+    "candidateId": "id",
+    "fullName": "name",
+    "location": "location.country"
+  },
+  "missingValuePolicy": "omit",
+  "showConfidence": false,
+  "showProvenance": false,
+  "confidence": {
+    "resume": 0.80,
+    "csv": 0.90,
+    "agreementBonus": 0.10,
+    "ambiguityPenalty": 0.15
+  }
+}

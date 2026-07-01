@@ -1,0 +1,11 @@
+{
+  "outputFields": ["candidateId", "fullName", "emails", "phones", "location", "skills", "experience", "education", "provenance", "overallConfidence"],
+  "fieldRename": {
+    "candidateId": "candidate_id",
+    "fullName": "full_name",
+    "location": "location.country"
+  },
+  "missingValuePolicy": "empty",
+  "showConfidence": true,
+  "showProvenance": true
+}

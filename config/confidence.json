@@ -1,0 +1,6 @@
+{
+  "resume": 0.95,
+  "csv": 0.85,
+  "agreementBonus": 0.05,
+  "ambiguityPenalty": 0.20
+}

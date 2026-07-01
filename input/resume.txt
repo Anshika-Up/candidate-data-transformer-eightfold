@@ -1,0 +1,4 @@
+John Doe
+Email: john.doe@example.com
+Phone: +1234567890
+Skills: ReactJS, NodeJS
